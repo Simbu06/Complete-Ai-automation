@@ -4,15 +4,58 @@ A permanent, portable, assessment-driven learning curriculum from Day 1 through 
 
 **Goal:** independently design, implement, test, deploy, troubleshoot and maintain practical AI automation workflows, and explain them confidently in interviews. Target: six months, around June 2027, 2 hours per core day, aspirational CTC above INR 4 LPA (not a guarantee).
 
-## Start here / resume in a new conversation
+## Your learning home
 
-1. Read [PROGRESS.md](PROGRESS.md) for the latest evidenced session and exact next topic.
-2. Open the relevant [phase file](#complete-roadmap).
-3. Copy [Master Continuation Prompt](prompts/MASTER-CONTINUATION.md) into any AI assistant. Attach/paste PROGRESS.md, the current phase section, latest session report and relevant project/assessment section if the assistant cannot read GitHub. Do not assume a URL gives an assistant access.
-4. Study and code independently, record assessment evidence and update the [core day tracker](progress/core-days.md).
-5. Save each assessed day as a separate Markdown report using [session template](progress/session-template.md).
+> **Resume: Day 2 — Functions and Modular Programming**  
+> Day 1 initial assessment: 65/100 · Day 1.1 revision: 97/100 · Quiz: 6/6. Day 2 remains in progress. See [verified progress](PROGRESS.md) before assuming any session is complete.
 
-**Baseline (9 Dec 2026):** Day 1 assessed 65/100; Day 1.1 revision passed 97/100, quiz 6/6; Day 2 Functions and Modular Programming in progress. The original scores are preserved in the historical reports. See PROGRESS.md for latest status.
+| Start studying | Track and prepare |
+| --- | --- |
+| [**Open the interactive learning dashboard — setup**](docs/README.md) | [Progress and resume position](PROGRESS.md) |
+| [**Full Day 2 tutorial**](lessons/day-002-functions.md) | [Master AI mentor continuation prompt](prompts/MASTER-CONTINUATION.md) |
+| [156-day roadmap](#complete-roadmap) | [156-day progress checklist](progress/core-days.md) |
+| [Daily lessons and practice](#learning-library) | [Assessment handbook and mastery gates](assessments/README.md) |
+| [Project specifications](projects/README.md) | [Interview and career preparation](interview/README.md) |
+
+### Learn interactively
+
+The [self-contained dashboard](docs/index.html) has a searchable 156-day curriculum, individual guided examples, independent practice, collapsible answer keys, weekly concept labs, interview flashcards, copyable AI prompts, checklists, assessment evidence fields and export/import of browser-local progress.
+
+**Open it now on your computer:**
+
+```bash
+git clone https://github.com/Simbu06/Complete-Ai-automation.git
+cd Complete-Ai-automation
+python3 -m http.server 8000 --directory docs
+```
+
+Visit http://localhost:8000. Already cloned? Run `git pull` first. For a hosted site, follow [GitHub Pages setup](docs/README.md#option-2--publish-using-github-pages); Pages must be enabled in repository settings separately. The GitHub source view is not itself an interactive website.
+
+### The daily learning cycle
+
+1. Read today's roadmap entry and prerequisite. 
+2. Read the **daily practice card**, predict its example output, and study the weekly lab for context.
+3. Attempt the independent exercise without opening the answer. Test edge cases.
+4. Ask your AI mentor for a review using the provided prompt; open the answer and correct your mistakes.
+5. Explain the concept aloud and answer interview questions. Record actual assessment evidence, weaknesses and revisions.
+6. Save the session as a separate report and update [verified progress](PROGRESS.md). Advance only when the gate passes.
+
+For a new AI conversation, provide [MASTER-CONTINUATION.md](prompts/MASTER-CONTINUATION.md), PROGRESS.md, the relevant lesson/practice card and latest session evidence. Do not rely on the assistant having access to the original chat.
+
+## Learning library
+
+Each core day now has its own concept explanation, concrete traceable example, independent exercise and collapsible expected result. The weekly labs provide additional explanations, worked examples, debugging traps and interview preparation. The detailed Day 2 tutorial includes function syntax, parameters, return values, scope, modular programming, coding challenges, tests and assessment guidance.
+
+| Phase | Roadmap | Daily guided practice | Weekly concept labs |
+| --- | --- | --- | --- |
+| 1 · Python | [Days 1–24](roadmap/phase-1.md) | [24 cards](handbook/phase-1-daily-practice.md) | [Weeks 1–4](handbook/phase-1-labs.md) |
+| 2 · Backend & automation | [Days 25–48](roadmap/phase-2.md) | [24 cards](handbook/phase-2-daily-practice.md) | [Weeks 5–8](handbook/phase-2-labs.md) |
+| 3 · LLM engineering | [Days 49–72](roadmap/phase-3.md) | [24 cards](handbook/phase-3-daily-practice.md) | [Weeks 9–12](handbook/phase-3-labs.md) |
+| 4 · RAG | [Days 73–96](roadmap/phase-4.md) | [24 cards](handbook/phase-4-daily-practice.md) | [Weeks 13–16](handbook/phase-4-labs.md) |
+| 5 · Agents & MCP | [Days 97–120](roadmap/phase-5.md) | [24 cards](handbook/phase-5-daily-practice.md) | [Weeks 17–20](handbook/phase-5-labs.md) |
+| 6 · Production & career | [Days 121–156](roadmap/phase-6.md) | [36 cards](handbook/phase-6-daily-practice.md) | [Weeks 21–26](handbook/phase-6-labs.md) |
+
+**Readiness is evidence-based:** cards and labs are learning materials, not completed session reports. Future day-specific teaching content is an expansion of the recovered curriculum, not a verbatim historical transcript. Progress saved in the dashboard is local to the browser; export backups, and maintain the repository's verified records separately.
 
 ## Complete roadmap
 
@@ -46,24 +89,24 @@ Use synthetic operational incidents; no access to real employer/customer records
 
 ```text
 Complete-Ai-automation/
-├── README.md
-├── PROGRESS.md
+├── README.md                   # learning home
+├── PROGRESS.md                 # verified learning evidence
+├── docs/
+│   ├── index.html              # interactive learning dashboard
+│   └── README.md               # local / GitHub Pages setup
 ├── roadmap/
-│   ├── phase-1.md
-│   ├── phase-2.md
-│   ├── phase-3.md
-│   ├── phase-4.md
-│   ├── phase-5.md
-│   └── phase-6.md
+│   └── phase-1.md … phase-6.md # original curriculum sequence
+├── handbook/
+│   ├── phase-1-daily-practice.md … phase-6-daily-practice.md
+│   └── phase-1-labs.md … phase-6-labs.md
+├── lessons/
+│   └── day-002-functions.md    # full current-day tutorial
 ├── notes/
 │   ├── day-01-python-for-automation.md
 │   └── day-01-1-python-revision.md
-├── projects/
-│   └── README.md
-├── assessments/
-│   └── README.md
-├── interview/
-│   └── README.md
+├── projects/README.md
+├── assessments/README.md
+├── interview/README.md
 ├── prompts/
 │   ├── MASTER-CONTINUATION.md
 │   └── README.md
