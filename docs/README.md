@@ -2,7 +2,7 @@
 
 [← Repository home](../README.md) · [Verified progress](../PROGRESS.md) · [Full Day 2 lesson](../lessons/day-002-functions.md)
 
-The dashboard in [index.html](index.html) is a self-contained, dependency-free static web application. It contains the complete 156-day curriculum, 26 concept labs, individual daily examples and exercises, revealable answers, interview flashcards, mentor prompts, and browser-local study tracking. No external model, account, database, API key or installation is required.
+The dashboard in [index.html](index.html) is a self-contained, dependency-free static web application. It contains the complete 156-day curriculum, 26 concept labs, individual daily examples and exercises, revealable answers, interview flashcards, mentor prompts, and browser-local study tracking. No external model, account, database, API key or installation is required. When online, the dashboard reads the public journey PROGRESS.md on load; a published JSON snapshot and bundled snapshot are fallbacks.
 
 ## Option 1 — Open locally now
 
@@ -36,10 +36,10 @@ The HTML source is committed; this does not itself enable Pages or prove the web
 
 ## Important boundaries
 
-Local study state is **not** a GitHub commit, a verified assessment, or shared cross-device state. The dashboard does not execute code, grade it automatically, send data to a server, or update PROGRESS.md. Continue saving real assessed sessions in notes/ and updating PROGRESS.md plus progress/core-days.md. Keep exported files private when they contain personal notes; do not enter credentials or confidential operational information.
+Local study state is **not** a GitHub commit, a verified assessment, or shared cross-device state. Only the official assessment history contributes to the verified counters and Resume button. The dashboard does not execute code, grade it automatically, send data to a server, or update PROGRESS.md. Continue saving real assessed sessions in notes/ and updating PROGRESS.md plus progress/core-days.md. Keep exported files private when they contain personal notes; do not enter credentials or confidential operational information.
 
-The initial dashboard shows the historical Day 1.1 pass and Day 2 in progress. Other days are not marked complete. The full Day 2 lesson and all daily practice cards are new teaching material, not historical session reports. Future assessments require actual work.
+The December 16 snapshot includes Day 1 and 2 revision passes and Day 3's 89/100 pass. The online dashboard reads newer verified records automatically; fallback status is displayed explicitly. The full Day 2 lesson and all daily practice cards are new teaching material, not historical session reports. Future assessments require actual work.
 
 ## Maintenance
 
-The curriculum data is embedded in index.html so the dashboard works without a build step or network fetch. The authoritative roadmap and handbook are Markdown. When changing a lesson, update its corresponding Markdown and dashboard data together; verify 156 consecutive core IDs, 26 weeks and valid JavaScript. Preserve historical scores. Browser-level interaction testing is recommended after deployment.
+Curriculum data remains embedded in index.html. The official progress loader reads linked assessment rows from the public journey PROGRESS.md; keep that table schema stable. The fallback is docs/verified-progress.json (version 1, source, sourceBlob, asOf, sessions with day, revision, path, score, extra, status and focus). Publish an updated snapshot when assessment history changes. The bundled snapshot provides offline fallback. The authoritative roadmap and handbook are Markdown. When changing a lesson, update its corresponding Markdown and dashboard data together; verify 156 consecutive core IDs, 26 weeks and valid JavaScript. Preserve historical scores. Browser-level interaction testing is recommended after deployment.
