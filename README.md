@@ -6,12 +6,12 @@ A permanent, portable, assessment-driven learning curriculum from Day 1 through 
 
 ## Your learning home
 
-> **Resume: Day 2 — Functions and Modular Programming**  
-> Day 1 initial assessment: 65/100 · Day 1.1 revision: 97/100 · Quiz: 6/6. Day 2 remains in progress. See [verified progress](PROGRESS.md) before assuming any session is complete.
+> **Resume: Day 4 — Errors and Input Validation**  
+> Day 3 passed at 89/100; Days 1 and 2 cleared via revisions. 3/156 core days cleared. See [live verified progress](https://github.com/Simbu06/ai-automation-engineer-journey/blob/main/PROGRESS.md) or [Academy snapshot](PROGRESS.md).
 
 | Start studying | Track and prepare |
 | --- | --- |
-| [**Open the interactive learning dashboard — setup**](docs/README.md) | [Progress and resume position](PROGRESS.md) |
+| [**Open the live interactive learning dashboard**](https://simbu06.github.io/Complete-Ai-automation/) | [Progress and resume position](PROGRESS.md) |
 | [**Full Day 2 tutorial**](lessons/day-002-functions.md) | [Master AI mentor continuation prompt](prompts/MASTER-CONTINUATION.md) |
 | [156-day roadmap](#complete-roadmap) | [156-day progress checklist](progress/core-days.md) |
 | [Daily lessons and practice](#learning-library) | [Assessment handbook and mastery gates](assessments/README.md) |
@@ -55,7 +55,7 @@ Each core day now has its own concept explanation, concrete traceable example, i
 | 5 · Agents & MCP | [Days 97–120](roadmap/phase-5.md) | [24 cards](handbook/phase-5-daily-practice.md) | [Weeks 17–20](handbook/phase-5-labs.md) |
 | 6 · Production & career | [Days 121–156](roadmap/phase-6.md) | [36 cards](handbook/phase-6-daily-practice.md) | [Weeks 21–26](handbook/phase-6-labs.md) |
 
-**Readiness is evidence-based:** cards and labs are learning materials, not completed session reports. Future day-specific teaching content is an expansion of the recovered curriculum, not a verbatim historical transcript. Progress saved in the dashboard is local to the browser; export backups, and maintain the repository's verified records separately.
+**Readiness is evidence-based:** cards and labs are learning materials, not completed session reports. Future day-specific teaching content is an expansion of the recovered curriculum, not a verbatim historical transcript. The dashboard reads verified progress from the journey repository; local drafts and self-reported passes remain browser-local and can be exported.
 
 ## Complete roadmap
 
@@ -120,6 +120,10 @@ Complete-Ai-automation/
 | --- | --- |
 | [Day 1 report](notes/day-01-python-for-automation.md) | Original assessment topics, examples, corrections, practice and interview Q&A |
 | [Day 1.1 report](notes/day-01-1-python-revision.md) | Nested dictionary revision, API extraction, tests and passed assessment |
+| [Day 2 report](notes/day-02-functions-and-modularity.md) | Functions and modularity, initial assessment |
+| [Day 2.1 report](notes/day-02-1-functions-revision.md) | Passed functions revision |
+| [Day 3 report](notes/day-03-python-comprehensions-sets-tuples-generators.md) | Comprehensions, sets, tuples and generators; passed |
+| [Canonical report index](https://github.com/Simbu06/ai-automation-engineer-journey/blob/main/README.md) | Latest daily reports and assessments |
 | [Assessment handbook](assessments/README.md) | Weekly and phase rubrics, practical Q&A, gate rules, final readiness |
 | [Interview handbook](interview/README.md) | Technical/scenario questions, mocks, resume, portfolio and application prep |
 | [AI prompt library](prompts/README.md) | Learn, practice, build, debug, review, assess, interview and resume |
@@ -145,5 +149,5 @@ The later revised plan superseded that duration with six months, 26 weeks and ab
 
 ## Keep it current
 
-Commit actual assessed session reports and update progress after each session. Preserve history. This repository is public: use synthetic data, redact identifiers and keep sensitive logs, credentials and personal job application details private. Existing scheduled sync for the older journey repository was not changed; configure a new target explicitly if desired. This repository is a learning guide, not yet an implementation of the projects or evidence of future completion.
+Commit actual assessed session reports to the journey repository first, then synchronize the Academy mirrors after each session. Preserve history. This repository is public: use synthetic data, redact identifiers and keep sensitive logs, credentials and personal job application details private. The original journey repository is the canonical assessment record. The dashboard automatically reads it on load; the Academy's Markdown progress and published JSON are mirrors. This repository is a learning guide, not yet an implementation of the projects or evidence of future completion.
 
