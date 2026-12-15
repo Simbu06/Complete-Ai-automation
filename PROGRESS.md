@@ -1,24 +1,26 @@
 # Learning progress — source of truth
 
-Last baseline update: 2026-12-09 (IST). This tracks demonstrated learning, not scheduled calendar time. Current roadmap uses 156 core days plus separate revision sessions and flexible buffer days.
+Last synchronized snapshot: 2026-12-16 (IST). Canonical assessment history: [journey PROGRESS.md](https://github.com/Simbu06/ai-automation-engineer-journey/blob/main/PROGRESS.md). This tracks demonstrated learning, not scheduled calendar time. Current roadmap uses 156 core days plus separate revision sessions and flexible buffer days.
 
 ## Resume here
 
-- Last passed session: Day 1.1 — Python revision, 97/100 (quiz 6/6).
-- Day 1 original assessment: 65/100; preserve original mark. Revision outcome +32 points across different assessments, not standardized mastery.
-- Current session: Day 2 — Functions and Modular Programming, in progress; no score yet.
-- Exact next learning task: continue Day 2 functions, parameters/defaults, scope, mutable defaults, main guard and modular incident reporting. Ask for the learner's current Day 2 attempt or run a short diagnostic; the precise unfinished exercise/submission was not recovered. Do not restart Day 1 or claim Day 2 passed.
-- Weak-area follow-up: nested dictionary group/metric path, hashability/lookup complexity, independent code and tests. Day 1.1 resolved tested gaps; continue spaced revision.
-- Next gate: Week 1 independent assessment on Day 6, after core Days 2–5 and any necessary revision.
+- Last passed session: Day 3 — Comprehensions, Sets, Tuples and Generators, 89/100.
+- Day 1 was cleared through Day 1.1 (97/100, quiz 6/6); Day 2 was cleared through Day 2.1 (86/100, quiz 8/8). Preserve original assessments.
+- Next session: Day 4 — Errors and Input Validation. Ready to start; no score yet.
+- Follow-up: independent testing, validation, requirement comprehension and complete technical explanations. Revisit percentage calculations and composite-key aggregation with new inputs.
+- Next gate: Week 1 independent assessment on Day 6, after Days 4–5 and necessary revisions.
 
 | Session | Score | Status | Evidence |
 | --- | --- | --- | --- |
 | Day 1 | 65/100 | Assessed; revision completed separately | [Report](notes/day-01-python-for-automation.md) |
 | Day 1.1 | 97/100; quiz 6/6 | Passed | [Report](notes/day-01-1-python-revision.md) |
-| Day 2 | Pending | In progress | [Phase 1 curriculum](roadmap/phase-1.md#day-002--functions-and-modular-programming) |
-| Days 3–156 | Not assessed | Planned | [Core day tracker](progress/core-days.md) |
+| Day 2 | 79/100 | Assessed; revision completed separately | [Report](notes/day-02-functions-and-modularity.md) |
+| Day 2.1 | 86/100; quiz 8/8 | Passed | [Report](notes/day-02-1-functions-revision.md) |
+| Day 3 | 89/100 | Passed | [Report](notes/day-03-python-comprehensions-sets-tuples-generators.md) |
+| Day 4 | Pending | Ready to start | [Phase 1 curriculum](roadmap/phase-1.md) |
+| Days 5–156 | Not assessed | Planned | [Core day tracker](progress/core-days.md) |
 
-Core day 1 cleared via revision; 1 of 156 core days cleared (0.64%). Day 2 is not counted complete. Nominal remaining core budget is 155 x 2h = 310h including Day 2; actual remaining time may differ because Day 2 has started and revision is extra. Historical study duration unknown.
+3 of 156 core days cleared (1.92%); revisions are separate sessions. Nominal remaining core budget: 153 × 2h = 306h. Actual time may differ; actual Day 3 duration was not recorded.
 
 ## Project and milestone tracker
 
@@ -58,4 +60,4 @@ Core day 1 cleared via revision; 1 of 156 core days cleared (0.64%). Day 2 is no
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |
 
-Original journey repository and its existing scheduled sync are not migrated or changed by this documentation. This new repository must be updated after sessions for continuity. If using automation, explicitly configure it for this target and verify permissions; do not assume it automatically follows this repository.
+The original journey repository is the canonical assessment record. This Academy tracker is a synchronized mirror; the website reads the canonical record directly with a published snapshot fallback. Preserve local drafts separately.
