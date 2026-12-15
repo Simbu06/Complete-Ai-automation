@@ -7,9 +7,9 @@ Update only from assessment evidence; Day 1.1 is extra revision. Dates and minut
 | Day | Topic | Status | Date | Score / evidence |
 | --- | --- | --- | --- | --- |
 | 001 | Python collections, loops, hashing | Cleared via revision | 2026-12-09 | 65/100 initial; [97/100 revision](../notes/day-01-1-python-revision.md) |
-| 002 | Functions and modular programming | In progress | — | — |
-| 003 | Conditionals, iteration and comprehensions | Planned | — | — |
-| 004 | Errors and input validation | Planned | — | — |
+| 002 | Functions and modular programming | Cleared via revision | 2026-12-12 | 79/100 initial; [86/100 revision](../notes/day-02-1-functions-revision.md) |
+| 003 | Conditionals, iteration and comprehensions | Passed | 2026-12-16 | [89/100](../notes/day-03-python-comprehensions-sets-tuples-generators.md) |
+| 004 | Errors and input validation | Ready to start | — | — |
 | 005 | Independent operational exercise | Planned | — | — |
 | 006 | Week 1 closed-book assessment | Planned | — | — |
 | 007 | Classes and objects | Planned | — | — |
